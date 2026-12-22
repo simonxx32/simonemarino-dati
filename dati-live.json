@@ -3,63 +3,78 @@
  "offerteAggiornate": "2026-12-22",
  "offerte": [
   {
-   "tipo": "Pacchetto",
-   "titolo": "Milano → San Francisco, Capodanno",
-   "dett": "Voli A/R da Roma o Milano + hotel 4* Union Square con colazione, 4-7 notti, prezzo a persona da Roma",
-   "prezzo": 1417,
-   "quando": "Partenze 25–31 dicembre",
+   "tipo": "Volo",
+   "titolo": "Milano → Muscat",
+   "dett": "Andata e ritorno da Bergamo, prezzo a persona",
+   "prezzo": 177,
+   "quando": "15–25 gennaio",
+   "andata": "2027-01-15",
+   "ritorno": "2027-01-25",
    "scade": "2026-12-25",
-   "dest": "san-francisco",
-   "link": "https://www.piratinviaggio.it/pacchetti/capodanno-san-francisco-last-minute"
+   "link": "https://www.piratinviaggio.it/voli/vola-in-oman-prezzi-incredibili",
+   "da": "bgy",
+   "a": "mct"
   },
   {
    "tipo": "Volo",
-   "titolo": "Milano → Budapest",
-   "dett": "Gita di un giorno, andata e ritorno in giornata",
-   "prezzo": 35,
-   "quando": "15 gennaio",
-   "andata": "2027-01-15",
-   "ritorno": "2027-01-15",
-   "scade": "2026-12-25",
-   "dest": "budapest",
-   "link": "https://www.piratinviaggio.it/voli/gita-low-cost-voli-giornata-londra-budapest-barcellona"
-  },
-  {
-   "tipo": "Pacchetto",
-   "titolo": "Vienna, volo + 2 notti in hotel 4*",
-   "dett": "Volo diretto A/R da Milano e 2 notti, prezzo a persona",
-   "prezzo": 94,
-   "quando": "9–11 febbraio",
-   "scade": "2026-12-25",
-   "link": "https://www.piratinviaggio.it/pacchetti/vienna-volo-hotel-4-stelle-febbraio"
-  },
-  {
-   "tipo": "Pacchetto",
-   "titolo": "Marrakech, volo + riad con spa",
-   "dett": "Volo diretto A/R da Bergamo e 3 notti con colazione, a persona",
-   "prezzo": 121,
-   "quando": "20–23 febbraio",
-   "scade": "2026-12-25",
-   "link": "https://www.piratinviaggio.it/pacchetti/marrakech-riad-medina-spa-colazione"
-  },
-  {
-   "tipo": "Pacchetto",
-   "titolo": "Valencia, volo + 3 notti in hotel 4*",
-   "dett": "Volo diretto A/R da Bergamo e 3 notti, a persona",
-   "prezzo": 173,
+   "titolo": "Venezia → Alicante",
+   "dett": "Andata e ritorno diretto, prezzo a persona",
+   "prezzo": 23,
    "quando": "16–19 gennaio",
+   "andata": "2027-01-16",
+   "ritorno": "2027-01-19",
    "scade": "2026-12-25",
-   "link": "https://www.piratinviaggio.it/pacchetti/valencia-weekend-4-stelle-spagna"
+   "link": "https://www.piratinviaggio.it/voli/voli-per-alicante-offerte-diretti",
+   "da": "vene",
+   "a": "alc"
   },
   {
-   "tipo": "Pacchetto",
-   "titolo": "Bucarest, Capodanno in gruppo (WeRoad)",
-   "dett": "Tour con Therme, walking tour e countdown; voli esclusi",
-   "prezzo": 249,
-   "quando": "30 dicembre – 1 gennaio",
+   "tipo": "Volo",
+   "titolo": "Milano → Barcellona",
+   "dett": "Solo andata, prezzo a persona",
+   "prezzo": 14,
+   "quando": "9 gennaio",
+   "andata": "2027-01-09",
    "scade": "2026-12-25",
-   "dest": "bucarest",
-   "link": "https://www.piratinviaggio.it/pacchetti/weroad-capodanno-bucarest"
+   "link": "https://www.piratinviaggio.it/voli/voli-a-tratta-low-cost",
+   "da": "mila",
+   "a": "bcn"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Palermo → Barcellona",
+   "dett": "Solo andata, prezzo a persona",
+   "prezzo": 9,
+   "quando": "25 gennaio",
+   "andata": "2027-01-25",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/voli/voli-a-tratta-low-cost",
+   "da": "pmo",
+   "a": "bcn"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Bologna → Varsavia",
+   "dett": "Solo andata con Wizz Air, prezzo a persona",
+   "prezzo": 9,
+   "quando": "21 gennaio",
+   "andata": "2027-01-21",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
+   "da": "blq",
+   "a": "wars"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Roma → Praga",
+   "dett": "Solo andata con Wizz Air, prezzo a persona",
+   "prezzo": 22,
+   "quando": "16 gennaio",
+   "andata": "2027-01-16",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
+   "da": "rome",
+   "a": "prg"
   }
  ],
  "notizie": {
