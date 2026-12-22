@@ -64,40 +64,40 @@
   }
  ],
  "notizie": {
-  "esempio": true,
-  "agg": "2026-12-21",
+  "esempio": false,
+  "agg": "2026-12-22",
   "voci": [
    {
-    "data": "2026-12-21",
-    "compagnia": "Esempio",
-    "tipo": "Sciopero",
-    "titolo": "Sciopero del trasporto aereo",
-    "testo": "Qui apparirà il riepilogo di uno sciopero: giorno, fasce orarie garantite e compagnie coinvolte.",
-    "link": ""
-   },
-   {
-    "data": "2026-12-20",
-    "compagnia": "Esempio",
-    "tipo": "Nuova rotta",
-    "titolo": "Nuovo volo diretto dall'Italia",
-    "testo": "Qui apparirà una nuova rotta: da quando parte, quante volte a settimana e i prezzi di lancio.",
-    "link": ""
-   },
-   {
-    "data": "2026-12-19",
-    "compagnia": "Esempio",
-    "tipo": "Bagagli",
-    "titolo": "Cambiano le regole sul bagaglio a mano",
-    "testo": "Qui apparirà un cambio di regole: misure, peso e da quando vale.",
-    "link": ""
-   },
-   {
     "data": "2026-12-18",
-    "compagnia": "Esempio",
+    "compagnia": "ENAV",
+    "tipo": "Sciopero",
+    "titolo": "Venerdì 15 gennaio sciopero ENAV e Techno Sky",
+    "testo": "Stop di 24 ore del personale ENAV e Techno Sky (UILT-UIL), con fermi locali a Napoli, Bari e Linate e 4 ore sui centri di Padova e Roma. Voli garantiti 7–10 e 18–21; a Palermo sciopera anche la vigilanza Securpol.",
+    "link": "https://www.sicurauto.it/news/traffico-e-viabilita/sciopero-trasporti-gennaio-2027-gli-stop-di-bus-treni-e-aerei/"
+   },
+   {
+    "data": "2026-12-11",
+    "compagnia": "UE",
     "tipo": "Documenti",
-    "titolo": "Nuovo permesso di ingresso",
-    "testo": "Qui apparirà una novità su visti e documenti, con il link alla pagina ufficiale.",
-    "link": ""
+    "titolo": "ETIAS: il lancio slitta al 2027",
+    "testo": "L'autorizzazione da 20 € (valida 3 anni) servirà ai cittadini non UE esenti da visto per entrare in Schengen; data precisa ancora non fissata. Gli italiani non sono coinvolti.",
+    "link": "https://thelocal.it/20261211/the-planned-changes-to-immigration-and-citizenship-in-italy-in-2027"
+   },
+   {
+    "data": "2026-12-01",
+    "compagnia": "Delta, United, Aeroméxico",
+    "tipo": "Nuova rotta",
+    "titolo": "Nuovi voli per gli USA e il Messico da Malpensa nel 2027",
+    "testo": "Aeroméxico Città del Messico–Malpensa dal 28 marzo, Delta Boston–Malpensa dal 6 maggio (giornaliero), United Washington–Malpensa dal 28 maggio. Delta anche Boston–Venezia dal 7 maggio.",
+    "link": "https://thelocal.it/20261201/listed-the-new-flights-to-and-from-italy-in-2027"
+   },
+   {
+    "data": "2026-12-01",
+    "compagnia": "Wizz Air",
+    "tipo": "Nuova rotta",
+    "titolo": "Napoli–Hurghada dal 2 dicembre",
+    "testo": "Nuovo collegamento Wizz Air con tre voli a settimana (mercoledì, venerdì, domenica) per tutto l'anno.",
+    "link": "https://thelocal.it/20261201/listed-the-new-flights-to-and-from-italy-in-2027"
    }
   ]
  }
