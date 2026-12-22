@@ -1,66 +1,65 @@
 {
- "offerteEsempio": true,
- "offerteAggiornate": "2026-12-21",
+ "offerteEsempio": false,
+ "offerteAggiornate": "2026-12-22",
  "offerte": [
   {
-   "tipo": "Volo",
-   "titolo": "Milano → New York",
-   "dett": "Andata e ritorno, solo bagaglio a mano",
-   "prezzo": 389,
-   "quando": "Febbraio – marzo",
-   "andata": "2027-02-15",
-   "ritorno": "2027-02-22",
-   "scade": "2027-01-10",
-   "dest": "new-york"
+   "tipo": "Pacchetto",
+   "titolo": "Milano → San Francisco, Capodanno",
+   "dett": "Voli A/R da Roma o Milano + hotel 4* Union Square con colazione, 4-7 notti, prezzo a persona da Roma",
+   "prezzo": 1417,
+   "quando": "Partenze 25–31 dicembre",
+   "scade": "2026-12-25",
+   "dest": "san-francisco",
+   "link": "https://www.piratinviaggio.it/pacchetti/capodanno-san-francisco-last-minute"
   },
   {
    "tipo": "Volo",
-   "titolo": "Roma → Málaga",
-   "dett": "Andata e ritorno, volo diretto",
-   "prezzo": 59,
-   "quando": "Marzo – aprile",
-   "andata": "2027-03-12",
-   "ritorno": "2027-03-16",
-   "scade": "2027-01-05",
-   "dest": "malaga"
-  },
-  {
-   "tipo": "Volo",
-   "titolo": "Milano → Tokyo",
-   "dett": "Andata e ritorno, uno scalo",
-   "prezzo": 612,
-   "quando": "Aprile – maggio",
-   "mese": "2027-04",
-   "scade": "2027-01-20",
-   "dest": "tokyo"
+   "titolo": "Milano → Budapest",
+   "dett": "Gita di un giorno, andata e ritorno in giornata",
+   "prezzo": 35,
+   "quando": "15 gennaio",
+   "andata": "2027-01-15",
+   "ritorno": "2027-01-15",
+   "scade": "2026-12-25",
+   "dest": "budapest",
+   "link": "https://www.piratinviaggio.it/voli/gita-low-cost-voli-giornata-londra-budapest-barcellona"
   },
   {
    "tipo": "Pacchetto",
-   "titolo": "Maldive, isola locale",
-   "dett": "7 notti con colazione, volo escluso",
-   "prezzo": 690,
-   "quando": "Gennaio – aprile",
-   "scade": "2027-01-31",
-   "dest": "maldive"
+   "titolo": "Vienna, volo + 2 notti in hotel 4*",
+   "dett": "Volo diretto A/R da Milano e 2 notti, prezzo a persona",
+   "prezzo": 94,
+   "quando": "9–11 febbraio",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/pacchetti/vienna-volo-hotel-4-stelle-febbraio"
   },
   {
-   "tipo": "Hotel",
-   "titolo": "Las Vegas, hotel sulla Strip",
-   "dett": "A notte, resort fee esclusa",
-   "prezzo": 79,
-   "quando": "Marzo – maggio",
-   "scade": "2027-02-15",
-   "dest": "las-vegas"
+   "tipo": "Pacchetto",
+   "titolo": "Marrakech, volo + riad con spa",
+   "dett": "Volo diretto A/R da Bergamo e 3 notti con colazione, a persona",
+   "prezzo": 121,
+   "quando": "20–23 febbraio",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/pacchetti/marrakech-riad-medina-spa-colazione"
   },
   {
-   "tipo": "Volo",
-   "titolo": "Napoli → Manchester",
-   "dett": "Andata e ritorno, volo diretto",
-   "prezzo": 42,
-   "quando": "Maggio – giugno",
-   "mese": "2027-05",
-   "scade": "2027-01-15",
-   "dest": "manchester"
+   "tipo": "Pacchetto",
+   "titolo": "Valencia, volo + 3 notti in hotel 4*",
+   "dett": "Volo diretto A/R da Bergamo e 3 notti, a persona",
+   "prezzo": 173,
+   "quando": "16–19 gennaio",
+   "scade": "2026-12-25",
+   "link": "https://www.piratinviaggio.it/pacchetti/valencia-weekend-4-stelle-spagna"
+  },
+  {
+   "tipo": "Pacchetto",
+   "titolo": "Bucarest, Capodanno in gruppo (WeRoad)",
+   "dett": "Tour con Therme, walking tour e countdown; voli esclusi",
+   "prezzo": 249,
+   "quando": "30 dicembre – 1 gennaio",
+   "scade": "2026-12-25",
+   "dest": "bucarest",
+   "link": "https://www.piratinviaggio.it/pacchetti/weroad-capodanno-bucarest"
   }
  ],
  "notizie": {
