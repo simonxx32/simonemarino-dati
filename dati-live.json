@@ -1,0 +1,104 @@
+{
+ "offerteEsempio": true,
+ "offerteAggiornate": "2026-12-21",
+ "offerte": [
+  {
+   "tipo": "Volo",
+   "titolo": "Milano → New York",
+   "dett": "Andata e ritorno, solo bagaglio a mano",
+   "prezzo": 389,
+   "quando": "Febbraio – marzo",
+   "andata": "2027-02-15",
+   "ritorno": "2027-02-22",
+   "scade": "2027-01-10",
+   "dest": "new-york"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Roma → Málaga",
+   "dett": "Andata e ritorno, volo diretto",
+   "prezzo": 59,
+   "quando": "Marzo – aprile",
+   "andata": "2027-03-12",
+   "ritorno": "2027-03-16",
+   "scade": "2027-01-05",
+   "dest": "malaga"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Milano → Tokyo",
+   "dett": "Andata e ritorno, uno scalo",
+   "prezzo": 612,
+   "quando": "Aprile – maggio",
+   "mese": "2027-04",
+   "scade": "2027-01-20",
+   "dest": "tokyo"
+  },
+  {
+   "tipo": "Pacchetto",
+   "titolo": "Maldive, isola locale",
+   "dett": "7 notti con colazione, volo escluso",
+   "prezzo": 690,
+   "quando": "Gennaio – aprile",
+   "scade": "2027-01-31",
+   "dest": "maldive"
+  },
+  {
+   "tipo": "Hotel",
+   "titolo": "Las Vegas, hotel sulla Strip",
+   "dett": "A notte, resort fee esclusa",
+   "prezzo": 79,
+   "quando": "Marzo – maggio",
+   "scade": "2027-02-15",
+   "dest": "las-vegas"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Napoli → Manchester",
+   "dett": "Andata e ritorno, volo diretto",
+   "prezzo": 42,
+   "quando": "Maggio – giugno",
+   "mese": "2027-05",
+   "scade": "2027-01-15",
+   "dest": "manchester"
+  }
+ ],
+ "notizie": {
+  "esempio": true,
+  "agg": "2026-12-21",
+  "voci": [
+   {
+    "data": "2026-12-21",
+    "compagnia": "Esempio",
+    "tipo": "Sciopero",
+    "titolo": "Sciopero del trasporto aereo",
+    "testo": "Qui apparirà il riepilogo di uno sciopero: giorno, fasce orarie garantite e compagnie coinvolte.",
+    "link": ""
+   },
+   {
+    "data": "2026-12-20",
+    "compagnia": "Esempio",
+    "tipo": "Nuova rotta",
+    "titolo": "Nuovo volo diretto dall'Italia",
+    "testo": "Qui apparirà una nuova rotta: da quando parte, quante volte a settimana e i prezzi di lancio.",
+    "link": ""
+   },
+   {
+    "data": "2026-12-19",
+    "compagnia": "Esempio",
+    "tipo": "Bagagli",
+    "titolo": "Cambiano le regole sul bagaglio a mano",
+    "testo": "Qui apparirà un cambio di regole: misure, peso e da quando vale.",
+    "link": ""
+   },
+   {
+    "data": "2026-12-18",
+    "compagnia": "Esempio",
+    "tipo": "Documenti",
+    "titolo": "Nuovo permesso di ingresso",
+    "testo": "Qui apparirà una novità su visti e documenti, con il link alla pagina ufficiale.",
+    "link": ""
+   }
+  ]
+ }
+}
