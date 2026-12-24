@@ -1,6 +1,6 @@
 {
  "offerteEsempio": false,
- "offerteAggiornate": "2026-12-23",
+ "offerteAggiornate": "2026-12-24",
  "offerte": [
   {
    "tipo": "Volo",
@@ -10,7 +10,7 @@
    "quando": "12–25 agosto",
    "andata": "2027-08-12",
    "ritorno": "2027-08-25",
-   "scade": "2026-12-26",
+   "scade": "2026-12-27",
    "link": "https://www.piratinviaggio.it/voli/agosto-in-california-voli-ar",
    "da": "rome",
    "a": "lax"
@@ -23,22 +23,23 @@
    "quando": "1–11 marzo",
    "andata": "2027-03-01",
    "ritorno": "2027-03-11",
-   "scade": "2026-12-26",
+   "scade": "2026-12-27",
    "link": "https://www.piratinviaggio.it/voli/vola-in-oman-prezzi-incredibili",
    "da": "bgy",
    "a": "mct"
   },
   {
    "tipo": "Volo",
-   "titolo": "Bologna → Varsavia",
-   "dett": "Solo andata, prezzo a persona",
-   "prezzo": 9,
-   "quando": "7 gennaio",
-   "andata": "2027-01-07",
-   "scade": "2026-12-26",
-   "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
-   "da": "blq",
-   "a": "wars"
+   "titolo": "Roma → Zanzibar",
+   "dett": "Andata e ritorno con Air Cairo (1 scalo), prezzo a persona",
+   "prezzo": 481,
+   "quando": "16–24 gennaio",
+   "andata": "2027-01-16",
+   "ritorno": "2027-01-24",
+   "scade": "2026-12-27",
+   "link": "https://www.piratinviaggio.it/voli/voli-italia-zanzibar",
+   "da": "rome",
+   "a": "znz"
   },
   {
    "tipo": "Volo",
@@ -47,22 +48,22 @@
    "prezzo": 12,
    "quando": "13 gennaio",
    "andata": "2027-01-13",
-   "scade": "2026-12-26",
+   "scade": "2026-12-27",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "mila",
    "a": "mad"
   },
   {
    "tipo": "Volo",
-   "titolo": "Torino → Barcellona",
+   "titolo": "Bologna → Varsavia",
    "dett": "Solo andata, prezzo a persona",
-   "prezzo": 10,
-   "quando": "10 gennaio",
-   "andata": "2027-01-10",
-   "scade": "2026-12-26",
+   "prezzo": 9,
+   "quando": "7 gennaio",
+   "andata": "2027-01-07",
+   "scade": "2026-12-27",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
-   "da": "trn",
-   "a": "bcn"
+   "da": "blq",
+   "a": "wars"
   },
   {
    "tipo": "Volo",
@@ -71,7 +72,7 @@
    "prezzo": 22,
    "quando": "16 gennaio",
    "andata": "2027-01-16",
-   "scade": "2026-12-26",
+   "scade": "2026-12-27",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "rome",
    "a": "prg"
@@ -79,8 +80,16 @@
  ],
  "notizie": {
   "esempio": false,
-  "agg": "2026-12-22",
+  "agg": "2026-12-24",
   "voci": [
+   {
+    "data": "2026-10-02",
+    "compagnia": "UE",
+    "tipo": "Bagagli",
+    "titolo": "Bagaglio a mano: nuove regole UE dal 23 ottobre 2027",
+    "testo": "Il regolamento UE è stato pubblicato il 2 ottobre 2026 e si applicherà dal 23 ottobre 2027: prezzi trasparenti con bagaglio a mano incluso. Fino ad allora valgono le regole delle singole compagnie.",
+    "link": "https://it.euronews.com/2026/10/01/nuove-regole-ue-sui-bagagli-a-mano-come-funzionano-e-quando-arrivano"
+   },
    {
     "data": "2026-12-18",
     "compagnia": "ENAV",
