@@ -1,6 +1,6 @@
 {
  "offerteEsempio": false,
- "offerteAggiornate": "2026-12-24",
+ "offerteAggiornate": "2026-12-25",
  "offerte": [
   {
    "tipo": "Volo",
@@ -10,7 +10,7 @@
    "quando": "12–25 agosto",
    "andata": "2027-08-12",
    "ritorno": "2027-08-25",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/agosto-in-california-voli-ar",
    "da": "rome",
    "a": "lax"
@@ -23,7 +23,7 @@
    "quando": "1–11 marzo",
    "andata": "2027-03-01",
    "ritorno": "2027-03-11",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/vola-in-oman-prezzi-incredibili",
    "da": "bgy",
    "a": "mct"
@@ -36,7 +36,7 @@
    "quando": "16–24 gennaio",
    "andata": "2027-01-16",
    "ritorno": "2027-01-24",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/voli-italia-zanzibar",
    "da": "rome",
    "a": "znz"
@@ -48,7 +48,7 @@
    "prezzo": 12,
    "quando": "13 gennaio",
    "andata": "2027-01-13",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "mila",
    "a": "mad"
@@ -60,7 +60,7 @@
    "prezzo": 9,
    "quando": "7 gennaio",
    "andata": "2027-01-07",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "blq",
    "a": "wars"
@@ -72,7 +72,7 @@
    "prezzo": 22,
    "quando": "16 gennaio",
    "andata": "2027-01-16",
-   "scade": "2026-12-27",
+   "scade": "2026-12-28",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "rome",
    "a": "prg"
@@ -80,7 +80,7 @@
  ],
  "notizie": {
   "esempio": false,
-  "agg": "2026-12-24",
+  "agg": "2026-12-25",
   "voci": [
    {
     "data": "2026-10-02",
