@@ -1,6 +1,6 @@
 {
  "offerteEsempio": false,
- "offerteAggiornate": "2026-12-26",
+ "offerteAggiornate": "2026-12-27",
  "offerte": [
   {
    "tipo": "Volo",
@@ -10,7 +10,7 @@
    "quando": "12–25 agosto",
    "andata": "2027-08-12",
    "ritorno": "2027-08-25",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "link": "https://www.piratinviaggio.it/voli/agosto-in-california-voli-ar",
    "da": "rome",
    "a": "lax"
@@ -23,7 +23,7 @@
    "quando": "1–11 marzo",
    "andata": "2027-03-01",
    "ritorno": "2027-03-11",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "link": "https://www.piratinviaggio.it/voli/vola-in-oman-prezzi-incredibili",
    "da": "bgy",
    "a": "mct"
@@ -32,11 +32,11 @@
    "tipo": "Volo",
    "titolo": "Roma → Zanzibar",
    "dett": "Andata e ritorno con Air Cairo (1 scalo), prezzo a persona",
-   "prezzo": 481,
+   "prezzo": 482,
    "quando": "16–24 gennaio",
    "andata": "2027-01-16",
    "ritorno": "2027-01-24",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "link": "https://www.piratinviaggio.it/voli/voli-italia-zanzibar",
    "da": "rome",
    "a": "znz"
@@ -48,7 +48,7 @@
    "prezzo": 22,
    "quando": "16 gennaio",
    "andata": "2027-01-16",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "dest": "praga",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "rome",
@@ -61,7 +61,7 @@
    "prezzo": 10,
    "quando": "8 gennaio",
    "andata": "2027-01-08",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "dest": "budapest",
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "veni",
@@ -74,16 +74,41 @@
    "prezzo": 17,
    "quando": "24 gennaio",
    "andata": "2027-01-24",
-   "scade": "2026-12-29",
+   "scade": "2026-12-30",
    "dest": "lanzarote",
    "link": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
    "da": "mxp",
    "a": "ace"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Milano → Madrid",
+   "dett": "Solo andata, Ryanair, prezzo a persona",
+   "prezzo": 15,
+   "quando": "10 gennaio",
+   "andata": "2027-01-10",
+   "scade": "2026-12-30",
+   "dest": "madrid",
+   "link": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
+   "da": "mila",
+   "a": "mad"
+  },
+  {
+   "tipo": "Volo",
+   "titolo": "Bologna → Barcellona",
+   "dett": "Solo andata, Ryanair, prezzo a persona",
+   "prezzo": 15,
+   "quando": "20 gennaio",
+   "andata": "2027-01-20",
+   "scade": "2026-12-30",
+   "link": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
+   "da": "blq",
+   "a": "bcn"
   }
  ],
  "notizie": {
   "esempio": false,
-  "agg": "2026-12-25",
+  "agg": "2026-12-27",
   "voci": [
    {
     "data": "2026-10-02",
