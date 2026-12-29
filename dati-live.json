@@ -1,7 +1,20 @@
 {
  "offerteEsempio": false,
- "offerteAggiornate": "2026-12-28",
+ "offerteAggiornate": "2026-12-29",
  "offerte": [
+  {
+   "tipo": "Volo",
+   "titolo": "Milano → Bangkok",
+   "dett": "Andata e ritorno con Air China (1 scalo), prezzo a persona",
+   "prezzo": 465,
+   "quando": "12–25 gennaio",
+   "andata": "2027-01-12",
+   "ritorno": "2027-01-25",
+   "scade": "2027-01-01",
+   "link": "https://www.piratinviaggio.it/voli/thailandia-voli-per-bangkok-in-alta-stagione",
+   "da": "mxp",
+   "a": "bkk"
+  },
   {
    "tipo": "Volo",
    "titolo": "Roma → Los Angeles",
@@ -10,7 +23,7 @@
    "quando": "12–25 agosto",
    "andata": "2027-08-12",
    "ritorno": "2027-08-25",
-   "scade": "2026-12-31",
+   "scade": "2027-01-01",
    "link": "https://www.piratinviaggio.it/voli/agosto-in-california-voli-ar",
    "da": "rome",
    "a": "lax"
@@ -23,7 +36,7 @@
    "quando": "1–11 marzo",
    "andata": "2027-03-01",
    "ritorno": "2027-03-11",
-   "scade": "2026-12-31",
+   "scade": "2027-01-04",
    "link": "https://www.piratinviaggio.it/voli/vola-in-oman-prezzi-incredibili",
    "da": "bgy",
    "a": "mct"
@@ -32,11 +45,12 @@
    "tipo": "Volo",
    "titolo": "Roma → Zanzibar",
    "dett": "Andata e ritorno con Air Cairo (1 scalo), prezzo a persona",
-   "prezzo": 482,
+   "prezzo": 481,
    "quando": "16–24 gennaio",
    "andata": "2027-01-16",
    "ritorno": "2027-01-24",
-   "scade": "2026-12-31",
+   "scade": "2027-01-02",
+   "dest": "2027-01-02",
    "link": "https://www.piratinviaggio.it/voli/voli-italia-zanzibar",
    "da": "rome",
    "a": "znz"
@@ -45,7 +59,7 @@
    "tipo": "Volo",
    "titolo": "Roma → Praga",
    "dett": "Solo andata, Wizz Air, prezzo a persona",
-   "prezzo": 22,
+   "prezzo": 25,
    "quando": "16 gennaio",
    "andata": "2027-01-16",
    "scade": "2026-12-31",
@@ -56,29 +70,16 @@
   },
   {
    "tipo": "Volo",
-   "titolo": "Venezia → Budapest",
-   "dett": "Solo andata, Wizz Air, prezzo a persona",
-   "prezzo": 10,
-   "quando": "8 gennaio",
-   "andata": "2027-01-08",
-   "scade": "2026-12-31",
-   "dest": "budapest",
-   "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
-   "da": "veni",
-   "a": "bud"
-  },
-  {
-   "tipo": "Volo",
-   "titolo": "Milano → Lanzarote",
-   "dett": "Solo andata, Ryanair da Malpensa, prezzo a persona",
-   "prezzo": 17,
-   "quando": "24 gennaio",
-   "andata": "2027-01-24",
-   "scade": "2026-12-31",
-   "dest": "lanzarote",
+   "titolo": "Milano → Parigi",
+   "dett": "Solo andata, Ryanair, prezzo a persona",
+   "prezzo": 15,
+   "quando": "10 gennaio",
+   "andata": "2027-01-10",
+   "scade": "2027-01-01",
+   "dest": "parigi",
    "link": "https://www.piratinviaggio.it/voli/promo-ryanair-voli-low-cost",
-   "da": "mxp",
-   "a": "ace"
+   "da": "mila",
+   "a": "pari"
   },
   {
    "tipo": "Volo",
@@ -92,23 +93,11 @@
    "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
    "da": "mxp",
    "a": "mad"
-  },
-  {
-   "tipo": "Volo",
-   "titolo": "Bologna → Varsavia",
-   "dett": "Solo andata, Wizz Air, prezzo a persona",
-   "prezzo": 9,
-   "quando": "7 gennaio",
-   "andata": "2027-01-07",
-   "scade": "2026-12-31",
-   "link": "https://www.piratinviaggio.it/voli/promo-wizz-air",
-   "da": "blq",
-   "a": "waw"
   }
  ],
  "notizie": {
   "esempio": false,
-  "agg": "2026-12-28",
+  "agg": "2026-12-29",
   "voci": [
    {
     "data": "2026-10-02",
